@@ -1,0 +1,8 @@
+langchain-anthropic
+langgraph
+pydantic>=2
+python-dotenv
+typst
+python-jobspy
+pandas
+browser-use

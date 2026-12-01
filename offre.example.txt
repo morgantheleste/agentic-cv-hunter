@@ -1,0 +1,5 @@
+Company: ACME Corp
+Title: Data Scientist Intern (6 months)
+Description:
+Paste the full text of a job posting here (French or English).
+The pipeline detects the language and writes the cover letter accordingly.

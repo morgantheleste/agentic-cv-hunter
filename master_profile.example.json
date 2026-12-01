@@ -1,0 +1,211 @@
+{
+  "contact": {
+    "name": "Jane Doe",
+    "default_headline": "Data Engineer Intern | 6-month end-of-studies internship starting March 2027",
+    "location": "City, Country",
+    "phone": "+33 6 00 00 00 00",
+    "email": "jane.doe@example.com",
+    "linkedin": "linkedin.com/in/your-handle",
+    "github": "github.com/your-handle"
+  },
+  "tailoring_rules": [
+    "1. Extract top 10 hard-skill keywords from the job posting.",
+    "2. Copy the posting's exact job title into the headline: '[Exact Role] | 6-month end-of-studies internship starting March 2027'.",
+    "3. Pick the closest summary variant (A to H) and naturally swap in the posting's two top keywords.",
+    "4. Select 3 to 4 bullets for KMUTT/CERSL from the bullet bank, ordered by relevance to the posting.",
+    "5. Reorder the 5 technical skills categories so the posting's most-requested category comes first; include both acronym and full form (e.g., 'Machine Learning (ML)').",
+    "6. Select exactly 2 projects from the projects_bank to keep the CV strictly on 1 page. PhishML + E-Sports Draft Predictor by default. Swap in 'Multi-Agent Job Application Pipeline' ONLY IF the offer mentions LLMs, Agents, Generative AI, NLP, or AI Engineering/Automation. Swap in '2D Chess-like Game Engine' for pure Software/GUI roles, or 'TIPE' for Physics/Signal/Research roles.",
+    "7. NEVER invent skills. NEVER present PhishML as a deployed web application."
+  ],
+  "summary_variants": {
+    "A_ML_DL": "Final-year engineering student (Master's level) in Data Science & Information Systems at SeaTech, with hands-on experience deploying deep learning models (super-resolution, dehazing) on a GPU cluster and building an explainable phishing-detection model (Random Forest, 0.056% FPR, 0.999 F1). Seeking a 6-month Machine Learning Engineer internship starting March 2027.",
+    "B_Data_Scientist": "Final-year engineering student in Data Science & Information Systems at SeaTech, experienced in the full modeling cycle: data preprocessing, leakage mitigation, benchmarking algorithms against a business-driven metric (false positive rate) and explaining results with SHAP. Seeking a 6-month Data Scientist internship starting March 2027.",
+    "C_Data_Engineer_Cloud": "Final-year engineering student in Data Science & Information Systems at SeaTech, with experience building production-ready preprocessing pipelines (Python, SQL), running heavy workloads on an HPC cluster (SLURM, NVIDIA L40) and Google Cloud training (BigQuery, two Skills Boost badges). Seeking a 6-month Data Engineer internship starting March 2027.",
+    "D_Computer_Vision_Remote_Sensing": "Final-year engineering student in Data Science & Information Systems at SeaTech, with coursework in satellite image processing (Python, OpenCV), who built a Streamlit platform for AI image-restoration models (HAUNet super-resolution, dehazing) and cut memory usage from 45+ GB to 3 GB with a custom image-tiling algorithm. Seeking a 6-month Computer Vision internship starting March 2027, ideally applied to remote sensing.",
+    "E_ML_Cybersecurity": "Final-year engineering student in Data Science & Information Systems at SeaTech, who built an end-to-end phishing detection pipeline (~18,000 URLs, Random Forest, 0.056% false positive rate) with SHAP-based analysis of forensic signals (payload size, CORS errors, security headers). Seeking a 6-month internship in machine learning for cybersecurity starting March 2027.",
+    "F_Software_Python": "Final-year engineering student in Data Science & Information Systems at SeaTech, who shipped a Streamlit portal deployed on university servers (SSH/SLURM backend, Docker) and used by students and researchers, with additional experience in C/C++ on Linux, Java and a custom Lua game engine. Seeking a 6-month Software Engineer internship starting March 2027.",
+    "G_Research_Engineer": "Final-year engineering student in Data Science & Information Systems at SeaTech, with a two-year experimental research project (TIPE) and a research-laboratory internship at KMUTT (CERSL) integrating deep learning models for lab-wide use. Seeking a 6-month applied AI research internship starting March 2027.",
+    "H_AI_Engineer_Agents_LLM": "Final-year engineering student in Data Science & Information Systems at SeaTech, experienced in deploying deep learning models on GPU clusters (Docker, SLURM) and building stateful multi-agent LLM workflows (LangGraph, Claude API, Pydantic structured outputs). Seeking a 6-month AI Engineer / MLOps internship starting March 2027."
+  },
+  "technical_skills_default": [
+    {
+      "category": "Machine & Deep Learning",
+      "skills": "Deep Learning (DL), Machine Learning (ML), Model Optimization, Computer Vision (CV), Satellite Image Processing, Image Super-Resolution, Signal Processing, Random Forest, XGBoost, Explainable AI (SHAP), PyTorch, TensorFlow, OpenCV. Familiar with: LLM architectures, RAG, Multi-Agent Systems (LangGraph)"
+    },
+    {
+      "category": "Data & Cloud",
+      "skills": "Python (pandas, NumPy, matplotlib), SQL, BigQuery, Google Cloud Platform (GCP), Data Preprocessing, Model Evaluation (FPR, F1-score)"
+    },
+    {
+      "category": "Programming",
+      "skills": "Python, C/C++ (Linux), Java (GUI / HMI development), Matlab, Lua"
+    },
+    {
+      "category": "Tools & Deployment",
+      "skills": "Linux, Docker, Git, FastAPI, Streamlit, Qt, SSH, SLURM / HPC (NVIDIA L40 GPU), Pydantic, Typst"
+    },
+    {
+      "category": "Other",
+      "skills": "Excel (advanced), PowerPoint, Word, AutoCAD"
+    }
+  ],
+  "professional_experience": {
+    "role": "Software Engineering & Data Science Intern",
+    "organization": "KMUTT, CERSL Laboratory, Bangkok, Thailand",
+    "period": "05/2026–08/2026",
+    "bullet_bank": [
+      {
+        "tags": [
+          "SWE",
+          "MLOps"
+        ],
+        "text": "Developed a Python/Streamlit web portal giving students and researchers self-service access to AI models (HAUNet super-resolution, dehazing), deployed with Docker on the university's servers."
+      },
+      {
+        "tags": [
+          "HPC",
+          "DE"
+        ],
+        "text": "Connected the portal to the university supercomputer (SLURM cluster, NVIDIA L40 GPU) over SSH to run heavy computations remotely."
+      },
+      {
+        "tags": [
+          "CV",
+          "ML",
+          "HPC"
+        ],
+        "text": "Experimented and designed an image-tiling algorithm (256x256 tiles) that cut memory usage from 45+ GB to 3 GB, bypassing out-of-memory (OOM) errors on large images."
+      },
+      {
+        "tags": [
+          "ML",
+          "CV"
+        ],
+        "text": "Debugged and stabilized deep learning model code, removing visual artifacts from output images."
+      },
+      {
+        "tags": [
+          "ML",
+          "Research"
+        ],
+        "text": "Integrated two pre-trained deep learning models (HAUNet x4 super-resolution, DA-Net dehazing) behind a simple inference interface, resolving checkpoint and architecture mismatches."
+      }
+    ]
+  },
+  "projects_bank": [
+    {
+      "id": "phishml",
+      "title": "PhishML: Phishing Detection via Machine Learning",
+      "subtitle": "Personal / academic project",
+      "period": "09/2025–06/2026",
+      "tags": [
+        "ML",
+        "DS",
+        "DE",
+        "Cyber",
+        "XAI"
+      ],
+      "condition": "Default core project. NEVER present as a deployed app.",
+      "bullets": [
+        "Built an end-to-end detection pipeline on a balanced 50/50 dataset of ~18,000 URLs, with data-leakage mitigation and a production-ready encoding pipeline (OrdinalEncoder).",
+        "Benchmarked three algorithms using False Positive Rate as the primary metric; selected Random Forest (0.056% FPR, 0.999 F1-score on test data).",
+        "Used SHAP to identify the key phishing signals: network payload size, CORS errors, security headers."
+      ]
+    },
+    {
+      "id": "esports_mlops",
+      "title": "E-Sports Draft Predictor (MLOps Pipeline)",
+      "subtitle": "Personal project",
+      "period": "09/2026–present",
+      "tags": [
+        "MLOps",
+        "DE",
+        "ML",
+        "SWE"
+      ],
+      "condition": "Select for MLOps, Data Engineering, Machine Learning, or Backend API roles.",
+      "bullets": [
+        "Built an automated Riot API data extraction pipeline with rate limiting, storing match history in SQLite.",
+        "Trained an XGBoost classifier, boosting accuracy from 45% to >60% via macro-level team composition feature engineering to mitigate data sparsity.",
+        "Deployed the model via a FastAPI REST API, connected to an asynchronous HTML/JS frontend."
+      ]
+    },
+    {
+      "id": "agentic_cv_hunter",
+      "title": "Autonomous Multi-Agent Job Application Pipeline",
+      "subtitle": "Personal project",
+      "period": "10/2026–present",
+      "tags": [
+        "AI_Engineering",
+        "LLM",
+        "Agents",
+        "NLP",
+        "Automation"
+      ],
+      "condition": "INCLUDE ONLY IF the job posting mentions LLMs, AI Agents, Generative AI, LangChain/LangGraph, NLP, Prompt Engineering, or AI Automation.",
+      "bullets": [
+        "Architected a stateful multi-agent workflow in Python (LangGraph, Anthropic Claude API) to analyze job postings, score profile alignment, and tailor application documents.",
+        "Enforced deterministic JSON outputs via Pydantic schemas and strict anti-hallucination guardrails grounded in a structured JSON knowledge base.",
+        "Automated one-page PDF compilation using programmatic Typst templates, cutting tailoring time from 30 minutes to seconds."
+      ]
+    },
+    {
+      "id": "lua_chess_engine",
+      "title": "2D Chess-like Game Engine (Lua / LÖVE)",
+      "subtitle": "Personal project",
+      "period": "02/2026–10/2026",
+      "tags": [
+        "SWE",
+        "UI"
+      ],
+      "condition": "INCLUDE ONLY IF the job posting is heavily focused on Software Engineering, Game Dev, C++/Lua, or GUI/HMI development.",
+      "bullets": [
+        "Implemented game engine logic: board state management, piece movement mechanics and rule validation (check, checkmate, stalemate).",
+        "Built a responsive GUI handling mouse selection, clicks and transition animations."
+      ]
+    },
+    {
+      "id": "tipe_water_droplets",
+      "title": "Electrostatic Charge Dynamics at Water Interfaces (TIPE)",
+      "subtitle": "Two-year academic research project",
+      "period": "09/2022–06/2024",
+      "tags": [
+        "Research",
+        "Physics",
+        "Signal"
+      ],
+      "condition": "INCLUDE ONLY IF the job posting is heavily R&D, Physics, Lab Research, or Signal Processing oriented.",
+      "bullets": [
+        "Designed and executed experimental setups subjecting water droplets to high-voltage electric fields in a hydrophobic environment.",
+        "Demonstrated the electrostatic attraction of an initially neutral droplet under electric fields; authored a comprehensive technical report."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Master of Science in Engineering (Diplôme d'ingénieur), Data Science, Information Processing & Systems",
+      "school": "SeaTech School of Engineering (INP Group), Toulon",
+      "period": "09/2024–09/2027 (expected)",
+      "details": "Relevant coursework: Deep Learning, Machine Learning, Model Optimization, Satellite Image Processing (Python / OpenCV), Signal Processing, C++ on Linux, HMI Development (Java), SQL"
+    },
+    {
+      "degree": "B.Sc. Engineering Sciences (Licence Sciences pour l'Ingénieur)",
+      "school": "University of Toulon",
+      "period": "01/2022–01/2024",
+      "details": "Two-year research project (TIPE) alongside coursework on charge dynamics at water interfaces; authored a comprehensive technical report."
+    }
+  ],
+  "leadership": {
+    "role": "President, SeaTech Sports Association (Bureau des Sports)",
+    "period": "02/2025–02/2026",
+    "details": "Organized sports tournaments and student events of 300 to 4,000 participants; managed a team of 25 volunteers and a budget of over €20,000."
+  },
+  "additional_experience": [
+    "Intern, IMET-BETP civil engineering design office, Toulon (01/2025): assisted with technical drawings and plans; used AutoCAD and Excel for project tracking and data analysis.",
+    "Municipal Worker, City of La Valette-du-Var (01/2023–01/2024): maintained public spaces in a small team under strict safety and quality standards."
+  ],
+  "certifications_and_languages": {
+    "certifications": "Google Cloud Skills Boost badges: Big Data and Machine Learning Fundamentals (Jan 2026); Build a Certification Study Guide: PMLE (Oct 2025)",
+    "languages": "French (native), English (professional, TOEIC 900 / B2+)"
+  }
+}
