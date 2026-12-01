@@ -1,4 +1,4 @@
-# 🤖 Agentic CV Hunter
+# Agentic CV Hunter
 
 **An autonomous multi-agent pipeline that finds internship offers, scores them against a candidate profile, tailors a one-page CV and a cover letter, and fills the application form — with a human always in control of the final click.**
 
@@ -12,22 +12,22 @@ Built with **LangGraph**, the **Anthropic Claude API**, **Pydantic structured ou
 
 ```mermaid
 flowchart LR
-    H["🔎 Hunter<br/>scraper.py<br/>(Indeed + LinkedIn)"] -->|new offers only| A
+    H[" Hunter<br/>scraper.py<br/>(Indeed + LinkedIn)"] -->|new offers only| A
     DB[("SQLite<br/>jobs_history.db")] <-->|dedup + status| H
 
     subgraph G["LangGraph — typed shared state"]
-        A["🧠 Analyst<br/>JobAnalysis"] --> R{"score ≥ 60 ?"}
-        R -- yes --> W["✍️ Writer<br/>TailoredApplication"]
+        A[" Analyst<br/>JobAnalysis"] --> R{"score ≥ 60 ?"}
+        R -- yes --> W[" Writer<br/>TailoredApplication"]
         R -- no --> X(["END · ignored"])
         W --> E(["END"])
     end
 
     KB[("master_profile.json<br/>knowledge base")] --> A
     KB --> W
-    W --> P["📄 Typst compiler<br/>pdf_generator.py<br/>auto-fit to 1 page"]
-    P --> HITL{"👤 Human<br/>confirmation"}
-    HITL -- yes --> B["🌐 Browser agent<br/>applicator.py<br/>(browser-use)"]
-    B --> S{"👤 Human clicks<br/>Submit"}
+    W --> P[" Typst compiler<br/>pdf_generator.py<br/>auto-fit to 1 page"]
+    P --> HITL{" Human<br/>confirmation"}
+    HITL -- yes --> B[" Browser agent<br/>applicator.py<br/>(browser-use)"]
+    B --> S{" Human clicks<br/>Submit"}
 ```
 
 | Agent | File | Role |

@@ -177,10 +177,10 @@ def generer_pdfs_candidature(profil: dict, analyse, candidature) -> str:
         nb_pages = compter_pages_pdf(chemin_cv_pdf)
         
         if nb_pages == 1:
-            print(f"📐 [Auto-Fit CV] Compilé sur 1 page exactement (police : {font_size}pt).")
+            print(f"[Auto-Fit CV] Compilé sur 1 page exactement (police : {font_size}pt).")
             break
     else:
-        print("⚠️ [Auto-Fit CV] Palier minimal atteint.")
+        print("[Auto-Fit CV] Palier minimal atteint.")
 
     # =========================================================================
     # COMPILATION DE LA LETTRE DE MOTIVATION (AVEC LIENS CLIQUABLES)

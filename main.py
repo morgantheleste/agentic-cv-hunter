@@ -129,8 +129,8 @@ async def lancer_campagne_candidatures():
 
     for offre in offres:
         print("\n" + "="*70)
-        print(f"🏢 Analyse de : {offre['entreprise']} — {offre['titre']}")
-        print(f"🔗 URL : {offre['url']}")
+        print(f" Analyse de : {offre['entreprise']} — {offre['titre']}")
+        print(f"URL : {offre['url']}")
 
         etat_initial = {
             "offre_brute": offre["description_complete"],
@@ -152,7 +152,7 @@ async def lancer_campagne_candidatures():
         print(f"📄 PDF prêts dans : ./{dossier_pdfs}/")
 
         # 4. Demande de confirmation rapide avant de lancer l'Agent Navigateur
-        choix = input(f"🚀 Lancer l'Agent Navigateur pour postuler chez {offre['entreprise']} (Score: {analyse.score_pertinence}/100) ? [o/n] : ")
+        choix = input(f"Lancer l'Agent Navigateur pour postuler chez {offre['entreprise']} (Score: {analyse.score_pertinence}/100) ? [o/n] : ")
         if choix.lower() == 'o':
             await postuler_sur_le_web(
                 job_url=offre["url"],
@@ -187,14 +187,14 @@ def mode_offre_unique():
     if not os.path.exists("offre.txt"):
         with open("offre.txt", "w", encoding="utf-8") as f:
             f.write("Colle ici le texte complet de l'offre de stage (Entreprise, Titre, Description)...")
-        print("📝 Fichier 'offre.txt' créé ! Colle ton annonce dedans et relance 'python main.py'.")
+        print("Fichier 'offre.txt' créé ! Colle ton annonce dedans et relance 'python main.py'.")
         return
 
     with open("offre.txt", "r", encoding="utf-8") as f:
         offre_texte = f.read().strip()
 
     if not offre_texte or offre_texte.startswith("Colle ici"):
-        print("⚠️ Ton fichier 'offre.txt' est vide. Colle une annonce dedans, sauvegarde et relance !")
+        print("Ton fichier 'offre.txt' est vide. Colle une annonce dedans, sauvegarde et relance !")
         return
 
     etat_initial = {
@@ -215,10 +215,10 @@ def mode_offre_unique():
 
     if resultat_final.get("candidature"):
         dossier = generer_pdfs_candidature(mon_profil, analyse, resultat_final["candidature"])
-        print("\n✅ Pack PDF généré avec succès !")
-        print(f"🎯 Mots-clés injectés : {', '.join(analyse.top_10_keywords)}")
-        print(f"🧩 Projets retenus : {analyse.projets_retenus_ids}")
-        print(f"📂 Dossier : ./{dossier}/")
+        print("\nPack PDF généré avec succès !")
+        print(f"Mots-clés injectés : {', '.join(analyse.top_10_keywords)}")
+        print(f"Projets retenus : {analyse.projets_retenus_ids}")
+        print(f"Dossier : ./{dossier}/")
 
         # Ouvre le dossier dans le Finder (macOS uniquement)
         if sys.platform == "darwin":

@@ -67,7 +67,7 @@ async def postuler_sur_le_web(job_url: str, dossier_pdfs: str, profil: dict,
     {instruction_finale}
     """
 
-    print(f"🌐 [Agent Navigateur] Ouverture de {job_url} et remplissage du formulaire...")
+    print(f" [Agent Navigateur] Ouverture de {job_url} et remplissage du formulaire...")
     agent = Agent(
         task=tache,
         llm=llm_nav,
@@ -81,7 +81,7 @@ async def postuler_sur_le_web(job_url: str, dossier_pdfs: str, profil: dict,
         if not auto_submit:
             await asyncio.to_thread(
                 input,
-                "\n⏸️ Formulaire rempli ! Vérifie la fenêtre, clique sur 'Envoyer', puis [Entrée] ici..."
+                "\n Formulaire rempli ! Vérifie la fenêtre, clique sur 'Envoyer', puis [Entrée] ici..."
             )
     finally:
         await browser.kill()  # ou browser.stop() selon ta version
